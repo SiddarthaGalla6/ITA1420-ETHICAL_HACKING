@@ -1,0 +1,12 @@
+mkdir experiment4
+cd experiment4
+touch sample.txt
+ls
+cat > sample.txt << 'EOF'
+Welcome to Kali Linux
+This is Experiment 4
+Learning Linux commands
+Using ls, cat and mkdir
+EOF
+cat sample.txt
+ls

@@ -1,0 +1,9 @@
+mkdir testdir
+cd testdir
+touch file1.txt file2.txt
+ls
+rm file1.txt
+ls
+users
+sudo apt install tree -y
+tree

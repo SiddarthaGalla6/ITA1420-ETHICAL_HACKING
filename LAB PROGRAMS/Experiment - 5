@@ -1,0 +1,8 @@
+mkdir experiment5
+cd experiment5
+touch oldfile.txt
+ls
+uptime
+date
+mv oldfile.txt newfile.txt
+ls
